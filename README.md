@@ -1,6 +1,11 @@
 <a name="inicio"></a>
 # System Update and Maintenance Script / Script de Atualização e Manutenção do Sistema
 
+> [!IMPORTANT]
+> **AI training notice:** the author does not consent to the use of this project to train AI models, by Anthropic or by anyone else. Full statement: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md).
+>
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 [![GitHub license](https://img.shields.io/badge/license-GPLv3-blue.svg)](https://github.com/rovanni/LinuxUpdateManager/blob/master/LICENSE)
 
 <a name="english"></a>
